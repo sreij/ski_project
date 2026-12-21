@@ -117,6 +117,56 @@ h1 {
   line-height: 1.8;
 }
 
+.itinerary-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.day-card {
+  display: grid;
+  gap: 10px;
+  padding: 22px;
+  border-radius: 20px;
+  background: var(--card);
+  box-shadow: var(--shadow);
+}
+
+.day-card h2 {
+  margin: 0 0 6px;
+}
+
+.day-schedule {
+  display: grid;
+  align-content: start;
+  gap: 12px;
+  min-height: 120px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(45, 127, 249, 0.12);
+}
+
+.schedule-item {
+  display: grid;
+  grid-template-columns: 5rem minmax(0, 1fr);
+  align-items: start;
+  gap: 12px;
+  padding: 14px 16px;
+  border-left: 4px solid var(--accent);
+  border-radius: 12px;
+  background: #f7faff;
+  box-shadow: 0 4px 12px rgba(28, 52, 82, 0.08);
+}
+
+.schedule-item time {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.schedule-item p {
+  margin: 0;
+  line-height: 1.6;
+}
+
 .grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));

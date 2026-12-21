@@ -17,7 +17,75 @@
       </nav>
     </header>
 
-    <main class="container grid">
+    <main class="container">
+      <section class="hero">
+        <h2>旅行日程</h2>
+        <p class="lead">これはあくまで予定です．道中好きなことをして，楽しい旅行にしていきましょう！</p>
+      </section>
+
+      <!-- 各予定は schedule-item を使って追加します:
+      <article class="schedule-item">
+        <time datetime="08:00">08:00</time>
+        <p>予定内容</p>
+      </article>
+      -->
+      <div class="itinerary-grid">
+        <section class="day-card" aria-labelledby="day0Title">
+          <h2 id="day0Title">0日目</h2>
+          <div class="day-schedule">
+            <h3>車の受け取り</h3>
+            <p><time datetime="18:00">18:00</time>　トヨタレンタカー大和南店で，車両の受け取り</p>
+            <h3>みんなの荷物を回収</h3>
+            <p>
+              <time datetime="18:15">18:15</time>～　みんなの荷物を回収して，車に積み込み．次の時間に回収に行きます！
+              <ul>
+                <li><time datetime="18:15">18:15</time>　齋藤家で荷物回収</li>
+              </ul>
+            </p> 
+            <h3>就寝</h3>
+            <p>～<time datetime="24:00">24:00</time>　明日に備えて早めに寝ましょう！</p>
+          </div>
+        </section>
+
+        <section class="day-card" aria-labelledby="day1Title">
+          <h2 id="day1Title">1日目</h2>
+          <div class="day-schedule">
+            <!-- 1日目の時程をここに追記 -->
+             <h3>出発！</h3>
+            <p>
+              <time datetime="08:00">08:00</time>　次の時間に迎えに行きます！
+              <ul>
+                <li><time datetime="08:00">08:00</time>　齋藤家出発</li>
+              </ul>
+            </p>
+          </div>
+        </section>
+
+        <section class="day-card" aria-labelledby="day2Title">
+          <h2 id="day2Title">2日目</h2>
+          <div class="day-schedule">
+            <!-- 2日目の時程をここに追記 -->
+          </div>
+        </section>
+
+        <section class="day-card" aria-labelledby="day3Title">
+          <h2 id="day3Title">3日目</h2>
+          <div class="day-schedule">
+            <!-- 3日目の時程をここに追記 -->
+            <h3>自宅に到着</h3>
+            <p><time datetime="18:00">18:00</time>　自宅に到着</p>
+          </div>
+        </section>
+
+        <section class="day-card" aria-labelledby="day4Title">
+          <h2 id="day4Title">4日目</h2>
+          <div class="day-schedule">
+            <!-- 4日目の時程をここに追記 -->
+            <h3>車の返却</h3>
+            <p><time datetime="10:00">10:00</time>　トヨタレンタカー大和南店で，車両の返却</p>
+          </div>
+        </section>
+      </div>
     </main>
   </body>
 </html>
